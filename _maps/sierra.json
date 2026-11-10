@@ -1,0 +1,23 @@
+{
+	"version": 1,
+	"map_name": "NSV Sierra",
+	"map_path": "map_files/NSVSierra",
+	"map_file": "Sierra.dmm",
+	"traits": [
+		{
+			"Linkage": "Cross"
+		},
+		{
+			"Baseturf": "/turf/open/space/openspace",
+			"Linkage": "Cross"
+		},
+		{
+			"Baseturf": "/turf/open/space/openspace",
+			"Linkage": "Cross"
+		},
+		{
+			"Baseturf": "/turf/open/space/openspace",
+			"Linkage": "Cross"
+		}
+	]
+}
