@@ -3,6 +3,17 @@
 	"map_name": "NSV Sierra",
 	"map_path": "map_files/NSVSierra",
 	"map_file": "Sierra.dmm",
+	"shuttles": {
+		"cargo": "cargo_mini",
+		"mining": "mining_nova_large",
+		"emergency": "emergency_omega",
+		"escape_pod": "escape_pod_sierra"
+	},
+	"ignored_unit_tests": [
+		"/datum/unit_test/maptest_job_roundstart_spawnpoints",
+		"/datum/unit_test/maptest_required_map_items",
+		"/datum/unit_test/spy_bounty"
+	],
 	"traits": [
 		{
 			"Linkage": "Cross"

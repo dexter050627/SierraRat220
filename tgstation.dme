@@ -10165,6 +10165,8 @@
 #include "modular_celadon\modules\server_interaction_topics\server_interaction_topics_handle.dm"
 #include "modular_celadon\modules\server_interaction_topics\topic_cleaner.dm"
 #include "modular_celadon\modules\server_interaction_topics\world.dm"
+#include "modular_celadon\modules\sierracontent\areas.dm"
+#include "modular_celadon\modules\sierracontent\datums.dm"
 #include "modular_celadon\modules\shutdown\shutdown_config.dm"
 #include "modular_celadon\modules\tips_newbie\extra_tips_navigation\datums\mind.dm"
 #include "modular_celadon\modules\tips_newbie\extra_tips_navigation\mob\dead\new_player\new_player.dm"
